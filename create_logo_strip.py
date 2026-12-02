@@ -60,7 +60,7 @@ LOGO_MAX_H = 34
 
 # Animation
 FRAME_COUNT = 400
-FRAME_DURATION = 300
+FRAME_DURATION = 500
 
 
 # ==========================================
