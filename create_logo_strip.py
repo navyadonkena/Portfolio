@@ -59,8 +59,8 @@ LOGO_MAX_W = 112
 LOGO_MAX_H = 34
 
 # Animation
-FRAME_COUNT = 100
-FRAME_DURATION = 120
+FRAME_COUNT = 400
+FRAME_DURATION = 150
 
 
 # ==========================================
